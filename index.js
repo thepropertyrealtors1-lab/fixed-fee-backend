@@ -20,7 +20,7 @@ app.use(helmet());
 // Routes
 // Root Route
 app.get("/", (req, res) => {
-  res.send("Welcome to love your postcode backend!");
+  res.send("Welcome to Fixed Fee backend!");
 });
 
 app.use("/api", emailRoutes);
